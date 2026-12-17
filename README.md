@@ -100,7 +100,7 @@ pnpm run buiwc-tw-ocg
 
 - orak-util-php : https://github.com/engtuncay/orak-util-php
 
-You should install the Oraksoft PHP utilities via Composer or include them in your project. That util library provides the FiCol, FiMeta, FkbCol,Fkb and Fdr classes used by this project.
+You should install the orak-util-php utility library  PHP utilities via Composer or include them in your project. That util library provides the FiCol, FiMeta, FkbCol,Fkb and Fdr classes used by this project.
 
 ## License
 
