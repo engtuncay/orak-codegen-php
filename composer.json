@@ -39,13 +39,13 @@
   },
   "scripts": {
     "ficom-ins": "composer install",
-    "fi-comp-up": "composer update",
-    "fi-comp-dump-optimize": ["composer dump-autoload -o"],
-    "fi-comp-install-dev": ["composer install --dev"],
+    "ficom-up": "composer update",
+    "ficom-dump-optimize": ["composer dump-autoload -o"],
+    "ficom-ins-dev": ["composer install --dev"],
     "phpcs": "vendor/bin/phpcs --standard=phpcs.xml",
     "test": "phpunit",
     "spark-serve": "php spark serve --port 9281",
-    "fisp-serve-local-ocg": [
+    "ficom-serve-ocg-local": [
       "orak-env-change filocal",
       "php spark serve --port 9281"
     ],
