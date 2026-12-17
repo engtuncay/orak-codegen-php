@@ -1,13 +1,12 @@
 <?php
 namespace App\Filters;
 
-use Codegen\OcgConfigs\OcgLibLogger;
-use Codegen\OcgConfigs\OcgConfig;
+use App\OcgApps\OcgConfigs\OcgConfig;
+use App\OcgApps\OcgConfigs\OcgLibLogger;
+use CodeIgniter\Filters\FilterInterface;
 use CodeIgniter\HTTP\RequestInterface;
 use CodeIgniter\HTTP\ResponseInterface;
-use CodeIgniter\Filters\FilterInterface;
 use Engtuncay\Phputils8\FiApps\FiAppConfig;
-use Engtuncay\Phputils8\FiLogs\IFiLogManager;
 
 class GlobalFilter implements FilterInterface
 {

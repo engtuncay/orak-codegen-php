@@ -2,7 +2,7 @@
 //require __DIR__ . '/../../vendor/autoload.php';
 //require __DIR__ . '/fiAppImports.php';
 
-use Codegen\FiMetas\App\FkcOcgApp;
+use App\OcgApps\OcgFics\FkcOcgApp;
 use Engtuncay\Phputils8\FiDtos\Fkb;
 
 view('fiAppImports.php');

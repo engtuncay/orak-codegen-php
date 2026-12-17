@@ -1,7 +1,8 @@
 <?php
 namespace App\Controllers;
 
-use Codegen\OcgConfigs\OcgLogger;
+
+use App\OcgApps\OcgConfigs\OcgLogger;
 use CodeIgniter\RESTful\ResourceController;
 use Engtuncay\Phputils8\FiApps\FiAppConfig;
 use Engtuncay\Phputils8\FiCores\FiString;

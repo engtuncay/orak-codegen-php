@@ -1,0 +1,52 @@
+<?php
+
+namespace App\OcgApps\OcgFics;
+
+// FkbCol Class Generation - v0.3
+
+use Engtuncay\Phputils8\FiCols\IFkbTableMeta;
+use Engtuncay\Phputils8\FiDtos\Fkb;
+use Engtuncay\Phputils8\FiDtos\FkbList;
+use Engtuncay\Phputils8\FiMetas\FimFiCol;
+
+class FkcOcgApp implements IFkbTableMeta
+{
+  public function getITxTableName(): string
+  {
+    return self::GetTxTableName();
+  }
+
+  public static function getTxTableName(): string
+  {
+    return "OcgApp";
+  }
+
+
+  public static function genTableCols(): FkbList
+  {
+    $fkbList = new FkbList();
+
+
+    return $fkbList;
+  }
+
+  public static function fapDbProfiles(): Fkb
+  {
+    $fkbCol = new Fkb();
+    $fkbCol->addFim(FimFiCol::fcTxFieldName(), 'fapDbProfiles');
+    $fkbCol->addFim(FimFiCol::fcTxFieldType(), 'csv');
+
+    return $fkbCol;
+  }
+
+
+  public function genITableCols(): FkbList
+  {
+    return self::genTableCols();
+  }
+
+  public function genITableColsTrans(): FkbList
+  {
+    return self::genTableColsTrans();
+  }
+}

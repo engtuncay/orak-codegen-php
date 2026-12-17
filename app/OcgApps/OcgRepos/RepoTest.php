@@ -1,9 +1,7 @@
 <?php
 namespace App\OcgApps\OcgRepos;
 
-use Codegen\OcgConfigs\OcgConfig;
-use Codegen\OcgConfigs\OcgLogger;
-use Engtuncay\Phputils8\FiApps\FiAppConfig;
+use App\OcgApps\OcgConfigs\OcgLogger;
 use Engtuncay\Phputils8\FiDbs\FiAbsRepoGeneric;
 use Engtuncay\Phputils8\FiDbs\FiQuery;
 use Engtuncay\Phputils8\FiDtos\Fdr;

@@ -2,6 +2,7 @@
 
 namespace App\Controllers;
 
+use CodeIgniter\HTTP\ResponseInterface;
 use CodeIgniter\RESTful\ResourceController;
 use Config\Services;
 use Engtuncay\Phputils8\FiCiHelpers\FiCiRoute;
@@ -25,7 +26,7 @@ class DemoCont extends ResourceController
   }
 
   #[FiCiRoute('testget', method: 'GET')]
-  public function testget()
+  public function testget(): ResponseInterface
   {
     return $this->respond(['message' => 'API is working (testget)']);
   }

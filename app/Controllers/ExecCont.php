@@ -2,10 +2,10 @@
 
 namespace App\Controllers;
 
-use Codegen\FiMetas\App\FimOcgForm;
-use Codegen\Modals\CgbUidGen;
-use Codegen\Modals\CgbUtils;
-use Codegen\Modals\CogDbDefs;
+use App\OcgApps\OcgBuss\CgbUidGen;
+use App\OcgApps\OcgBuss\CgbUtils;
+use App\OcgApps\OcgBuss\CogDbDefs;
+use App\OcgApps\OcgFims\FimOcgForm;
 use CodeIgniter\RESTful\ResourceController;
 use Config\Services;
 use Engtuncay\Phputils8\FiDtos\Fdr;

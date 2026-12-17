@@ -2,7 +2,7 @@
 
 namespace App\Controllers;
 
-use Codegen\FiMetas\App\FkcOcgApp;
+use App\OcgApps\OcgFics\FkcOcgApp;
 use CodeIgniter\RESTful\ResourceController;
 use Engtuncay\Phputils8\FiCores\FiString;
 use Engtuncay\Phputils8\FiDtos\Fdr;

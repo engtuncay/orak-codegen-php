@@ -2,8 +2,8 @@
 
 namespace App\Controllers;
 
-use Codegen\Modals\CgbCodegen;
-use Codegen\Modals\CgbUtils;
+use App\OcgApps\OcgBuss\CgbCodegen;
+use App\OcgApps\OcgBuss\CgbUtils;
 use CodeIgniter\RESTful\ResourceController;
 use Config\Services;
 use Engtuncay\Phputils8\FiDtos\Fkb;
