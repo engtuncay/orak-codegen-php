@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<ruleset name="Oraksoft Codegen PHP">
+	<description>Project coding standard: PSR-12 plus class-file-name check</description>
+	<rule ref="Squiz.ControlStructures.ControlSignature"><severity>0</severity></rule>
+
+	<!-- Base standard (PSR12) but exclude indentation-related sniffs -->
+	<rule ref="PSR12">
+		<exclude name="Generic.WhiteSpace.ScopeIndent" />
+		<exclude name="Generic.WhiteSpace.DisallowTabIndent" />
+		<exclude name="Generic.WhiteSpace.DisallowSpaceIndent" />
+		<exclude name="Generic.Files.LineLength" />
+    <exclude name="Generic.ControlStructures.InlineControlStructure" />
+    <exclude name="Squiz.WhiteSpace.SuperfluousWhitespace" />
+    <exclude name="Generic.Files.LineEndings" />
+    <exclude name="Squiz.ControlStructures.ControlSignature" />
+	</rule>
+
+	<!-- Treat a tab as 2 spaces for indentation calculations -->
+	<config name="tabWidth" value="2" />
+
+	<!-- Note: ScopeIndent rule removed to disable indentation checks -->
+
+	<!-- Ensure class name matches file name (case-sensitive) -->
+	<rule ref="Squiz.Classes.ClassFileName" />
+
+	<!-- Disable indentation checks -->
+	<exclude name="Generic.WhiteSpace.ScopeIndent" />
+	<exclude name="Generic.WhiteSpace.DisallowTabIndent" />
+	<exclude name="Generic.WhiteSpace.DisallowSpaceIndent" />
+	<exclude name="Generic.Files.LineLength" />
+  <exclude name="Generic.ControlStructures.InlineControlStructure" />
+  <exclude name="Squiz.WhiteSpace.SuperfluousWhitespace" />
+  <exclude name="Generic.Files.LineEndings" />
+  <exclude name="Squiz.ControlStructures.ControlSignature" />
+
+
+	<!-- Exclude vendor and public assets -->
+	<exclude-pattern>vendor/*</exclude-pattern>
+	<exclude-pattern>public/assets/*</exclude-pattern>
+
+	<fileExtensions>
+		<fileExtension>php</fileExtension>
+	</fileExtensions>
+</ruleset>

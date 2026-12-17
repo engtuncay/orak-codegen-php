@@ -1,0 +1,59 @@
+{
+  "copyDepsModulesToCopy": [
+    {
+      "name": "notiflix",
+      "file": "dist/notiflix-aio-3.3.0.min.js"
+    },
+    {
+      "name": "bootstrap-icons",
+      "file": "font/bootstrap-icons.min.css"
+    },
+    {
+      "name": "bootstrap-icons",
+      "file": "font/fonts/bootstrap-icons.woff",
+      "destFolder": "fonts"
+    },
+    {
+      "name": "bootstrap-icons",
+      "file": "font/fonts/bootstrap-icons.woff2",
+      "destFolder": "fonts"
+    },
+    {
+      "name": "clipboard",
+      "file": "dist/clipboard.min.js"
+    },
+    {
+      "name": "orak-util-js",
+      "file": "dist/orak-util-js.js"
+    },
+    {
+      "name": "orak-util-js",
+      "file": "dist/orak-util-js.d.ts"
+    },
+    {
+      "name": "orak-util-js",
+      "file": "dist/orak-util-js.js.map"
+    }
+  ],
+  "copyDepsLibFolder": "public/orak_modules",
+  "copyDepsLibFolderEmpty": true,
+  "fiDeployZipFile": "oraksoft_codegen_php",
+  "zip_package": [
+    "app/",
+    "Codegen/",
+    "public/",
+    "vendor/",
+    ".htaccess",
+    ".env"
+  ],
+  "zip_package_comment": [
+    "writable/",
+    "writable ilk olarak yüklenir sonrakiler dahil edilmez"
+  ],
+  "zip_package_out_file": "dist/codegen",
+  "osf_ftp_local_file": "dist/codegen.zip",
+  "osf_ftp_remote_path": "home/orakuser_codegen/",
+  "osf_ftp_remote_path_url": "",
+  "osf_ftp_local_file_ozpas": "dist/codegen-ozpas.tar.gz",
+  "osf_ftp_remote_path_ozpas": "cdg.ozpas.com.tr"
+}
