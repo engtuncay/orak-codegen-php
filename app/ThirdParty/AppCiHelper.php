@@ -1,4 +1,5 @@
 <?php
+
 namespace App\ThirdParty;
 
 use CodeIgniter\Router\RouteCollection;
@@ -19,5 +20,13 @@ class AppCiHelper
     //log_message('info', 'AppCiHelper::addRoutePost - ' . $fiRouteEnt->getTxRelUrl() . ' -> ' . $fiRouteEnt->getClassMethodTarget());
     $routes->post($fiRouteEnt->getTxRelUrl(), $fiRouteEnt->getClassMethodTarget());
   }
-  
+
+  public static function registerAttributeRoutes(RouteCollection $routes, string $class): void
+  {
+     $fiRouteEnts = FiCiHelper::getRouteDefsByAtt($class);
+
+     foreach ($fiRouteEnts as $fiRouteEnt) {
+       $routes->match($fiRouteEnt->getVerbs(), $fiRouteEnt->getFullPath(), $fiRouteEnt->getHandler(), $fiRouteEnt->getOptions());
+     }
+  }
 }

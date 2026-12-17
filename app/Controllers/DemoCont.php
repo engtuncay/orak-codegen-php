@@ -4,9 +4,11 @@ namespace App\Controllers;
 
 use CodeIgniter\RESTful\ResourceController;
 use Config\Services;
+use Engtuncay\Phputils8\FiCiHelpers\FiCiRoute;
 use Engtuncay\Phputils8\FiDbs\FiQuery;
 use Engtuncay\Phputils8\FiPdos\FiPdo;
 
+// #[FiCiRoute('api/users', options: ['filter' => 'auth'])]
 class DemoCont extends ResourceController
 {
   public function index()
@@ -22,6 +24,7 @@ class DemoCont extends ResourceController
     return $this->respond(['result' => ['refValue' => 'Gelen veri: ' . json_encode($data, JSON_UNESCAPED_UNICODE)]]);
   }
 
+  #[FiCiRoute('testget', method: 'GET')]
   public function testget()
   {
     return $this->respond(['message' => 'API is working (testget)']);
