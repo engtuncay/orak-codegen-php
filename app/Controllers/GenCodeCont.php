@@ -6,7 +6,7 @@ use App\OcgApps\OcgBuss\CgbCodegen;
 use App\OcgApps\OcgBuss\CgbUtils;
 use App\OcgApps\OcgBuss\CogCsharpFecClass;
 use App\OcgApps\OcgBuss\CogCsharpFiMeta;
-use App\OcgApps\OcgBuss\CogCSharpFkbCol;
+use App\OcgApps\OcgBuss\CogCsharpFkbCol;
 use App\OcgApps\OcgBuss\CogDbSqlite;
 use App\OcgApps\OcgBuss\CogJavaFecClass;
 use App\OcgApps\OcgBuss\CogJavaFicClass;
@@ -142,7 +142,7 @@ class GenCodeCont extends ResourceController
     #---- Csharp
     if ($selCsharp == 1) $cogGenCode = new CogCsharpFecClass();
     if ($selCsharp == 2 || $selCsharp == 4) $cogGenCode = new CogCsharpFiMeta();
-    if ($selCsharp == 3) $cogGenCode = new CogCSharpFkbCol();
+    if ($selCsharp == 3) $cogGenCode = new CogCsharpFkbCol();
 
     #---- Php
     if ($selPhp == 1) $cogGenCode = new CogPhpFecClass();
