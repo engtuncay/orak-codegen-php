@@ -31,6 +31,7 @@ AppCiHelper::addRoutePost($routes, 'getEntityList', EntityCont::class);
 //AppCiHelper::addRouteGet($routes, 'testget', DemoCont::class);
 AppCiHelper::registerAttributeRoutes($routes, DemoCont::class);
 
+
 AppCiHelper::addRouteGet($routes, 'test', DemoCont::class);
 AppCiHelper::addRouteGet($routes, 'test1', ApiTest::class);
 AppCiHelper::addRoutePost($routes, 'testpost', DemoCont::class);

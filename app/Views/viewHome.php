@@ -24,8 +24,8 @@ $fkbData = new Fkb($data);
   ?>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Oraksoft Code Generator</title>
-  <!-- <link rel="stylesheet" href="<? //= base_url('orak_modules/oraksoft-tw-css-lib/oraksoft-tw-lib.css') 
+  <title>Orak Code Generator</title>
+  <!-- <link rel="stylesheet" href="<? //= base_url('orak_modules/oraksoft-tw-css-lib/reft-tw-lib.css')
                                     ?>"> -->
   <link rel="stylesheet" href="<?= base_url('css/codeblock.css') ?>">
   <link rel="stylesheet" href="<?= base_url('output.css') ?>">
@@ -53,7 +53,7 @@ $fkbData = new Fkb($data);
     <section id="fr1" class="flex flex-col">
       <!-- flex1 -->
       <div id="f11" class="bg-blue-500 text-white rounded-lg p-2 my-0.5">
-        <h3 class="text-center text-2xl font-bold">Oraksoft Code Generator</h3>
+        <h3 class="text-center text-2xl font-bold">Orak Code Generator</h3>
       </div>
 
       <div id="fr12" class="flex justify-start border rounded-lg shadow-lg my-0.5 px-2 py-1 gap-x-2">

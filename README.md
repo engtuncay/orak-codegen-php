@@ -2,6 +2,8 @@
 
 Orak Code Generator is a web-based code generation tool built with PHP and CodeIgniter 4. It reads a DML (data model) spreadsheet or CSV file and generates FiCol-related boilerplate classes and database DDL. It can also read table metadata from a configured database profile and export it as CSV for use as DML input.
 
+![home-orak-code-gen](./readme-assets/ss-home-orak-codegen.jpg)
+
 ## Features
 
 - Read DML data from `.xlsx`, `.xls`, and `.csv` files.
