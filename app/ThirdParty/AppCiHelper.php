@@ -7,6 +7,15 @@ use Engtuncay\Phputils8\FiCiHelpers\FiCiHelper;
 
 class AppCiHelper
 {
+  public static function registerAttributeRoutes(RouteCollection $routes, string $class): void
+  {
+    $fiRouteEnts = FiCiHelper::getRouteDefsByAtt($class);
+
+    foreach ($fiRouteEnts as $fiRouteEnt) {
+      $routes->match($fiRouteEnt->getVerbs(), $fiRouteEnt->getFullPath(), $fiRouteEnt->getHandler(), $fiRouteEnt->getOptions());
+    }
+  }
+
   public static function addRouteGet(RouteCollection $routes, string $txMethodName, mixed $controller)
   {
     $fiRouteEnt = FiCiHelper::getRouteEnt($txMethodName, $controller);
@@ -21,12 +30,4 @@ class AppCiHelper
     $routes->post($fiRouteEnt->getTxRelUrl(), $fiRouteEnt->getClassMethodTarget());
   }
 
-  public static function registerAttributeRoutes(RouteCollection $routes, string $class): void
-  {
-     $fiRouteEnts = FiCiHelper::getRouteDefsByAtt($class);
-
-     foreach ($fiRouteEnts as $fiRouteEnt) {
-       $routes->match($fiRouteEnt->getVerbs(), $fiRouteEnt->getFullPath(), $fiRouteEnt->getHandler(), $fiRouteEnt->getOptions());
-     }
-  }
 }
