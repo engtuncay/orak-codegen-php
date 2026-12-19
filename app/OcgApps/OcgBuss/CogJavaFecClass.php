@@ -21,7 +21,7 @@ class CogJavaFecClass implements ICogGenClassCode
 {
   public function genClassCode(FkbList $fkbList): string
   {
-    $iCogSpecs = $this->getCogSpecs(); // 
+    $iCogSpecs = $this->getCogSpecs();
 
     // if (FiCollection.isEmpty(fiCols)) return;
     $sbClassContent = new FiStrbui();
@@ -33,7 +33,7 @@ class CogJavaFecClass implements ICogGenClassCode
 
     // content'ler (contentler şablonun içerisindeki content alanın yerleştirilecek içerik)
     $sbGetTableColsContent = new FiStrbui();
-    $sbGetTableColsTransContent = new FiStrbui();
+    //$sbGetTableColsTransContent = new FiStrbui();
     $sbGetFclDtoContent = new FiStrbui();
     $sbGetFkfAllMethodContent = new FiStrbui();
     $sbGetFkfDefsMethodContent = new FiStrbui();
@@ -65,7 +65,7 @@ class CogJavaFecClass implements ICogGenClassCode
 
       $this->processFiColsMethods($sbFiColMethodsFull, $fkbItem);
       $this->processGetTableColsContent($sbGetTableColsContent, $fkbItem);
-      $this->processGetTableColsTransContent($sbGetTableColsTransContent, $fkbItem);
+      //$this->processGetTableColsTransContent($sbGetTableColsTransContent, $fkbItem);
       $this->processGetFkfDefsContent($sbGetFkfDefsMethodContent, $fkbItem);
       $this->processGetFclDtoContent($sbGetFclDtoContent, $fkbItem);
 
@@ -80,7 +80,7 @@ class CogJavaFecClass implements ICogGenClassCode
     $txGetTableColsMetFull = FiTemplate::replaceParams($this->getTempGetTableColsMet(), Fkb::bui()->buiPut("ficListBody", $sbGetTableColsContent->toString()));
 
     // String
-    $txGetTableColsTransMetFull = FiTemplate::replaceParams($this->getTempGetTableColsTransMet(), Fkb::bui()->buiPut("ficListBodyTrans", $sbGetTableColsTransContent->toString()));
+//    $txGetTableColsTransMetFull = FiTemplate::replaceParams($this->getTempGetTableColsTransMet(), Fkb::bui()->buiPut("ficListBodyTrans", $sbGetTableColsTransContent->toString()));
 
     $txGetFkfAllMetFull = FiTemplate::replaceParams($this->getTempGetFkfAllMet(), Fkb::bui()->buiPut("getFkbFieldsAllContent", $sbGetFkfAllMethodContent->toString()));
 
@@ -97,8 +97,8 @@ class CogJavaFecClass implements ICogGenClassCode
 
     $sbClassContent->append("\n");
     $sbClassContent->append($txGetTableColsMetFull);
-    $sbClassContent->append("\n\n");
-    $sbClassContent->append($txGetTableColsTransMetFull);
+//    $sbClassContent->append("\n\n");
+//    $sbClassContent->append($txGetTableColsTransMetFull);
     $sbClassContent->append("\n\n");
     $sbClassContent->append($sbFiColMethodsFull->toString());
     $sbClassContent->append("\n");
@@ -284,21 +284,21 @@ public FiCol {{fieldMethodName}}()
 EOD;
   }
 
-  /**
-   * @return string
-   */
-  public function getTempGetTableColsTransMet(): string
-  {
-    return <<<EOD
-public FicList getTableColsTrans() {
-  FicList ficList = new FicList();
-  
-  {{ficListBodyTrans}}
-  
-  return ficList;
-}
-EOD;
-  }
+//  /**
+//   * @return string
+//   */
+//  public function getTempGetTableColsTransMet(): string
+//  {
+//    return <<<EOD
+//public FicList getTableColsTrans() {
+//  FicList ficList = new FicList();
+//
+//  {{ficListBodyTrans}}
+//
+//  return ficList;
+//}
+//EOD;
+//  }
 
   /**
    * @return string
