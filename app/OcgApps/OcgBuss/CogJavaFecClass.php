@@ -246,15 +246,16 @@ class CogJavaFecClass implements ICogGenClassCode
 
     //$txKeyClassBloEx = FimFiCodeTemp::classBlockExtra()->getTxKey();
     //$txKeyClassContent = FimFiCodeTemp::classContent()->getTxKey();
+    $plahClassContent = FimFiCodeTemp::classContent()->getTxKeyAsPlah();
 
     //String
     $templateMain = <<<EOD
 
-import ozpasyazilim.utils.table.FiCol;
-import ozpasyazilim.utils.table.FicList;
-import ozpasyazilim.utils.datatypes.Fkf;
-import ozpasyazilim.utils.fidborm.AbsFecTable;
-import ozpasyazilim.utils.metadata.fimCodegen.FimFcIdTypes;
+import ozpasyazilim.utils.fiDbOrm.FiCol;
+import ozpasyazilim.utils.fiDbOrm.FicList;
+import ozpasyazilim.utils.fiDbOrm.AbsFecTable;
+import ozpasyazilim.utils.fiContainers.Fkf;
+import ozpasyazilim.utils.fimetas.fimCodegen.FimFcIdTypes;
       
 public class {{classPref}}{{entityName}} extends AbsFecTable
 {
@@ -263,7 +264,7 @@ public class {{classPref}}{{entityName}} extends AbsFecTable
     return new {{classPref}}{{entityName}}();
   }
 
-{{classContent}}
+$plahClassContent
 
 }
 EOD;
